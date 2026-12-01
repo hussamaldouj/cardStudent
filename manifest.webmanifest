@@ -1,0 +1,1 @@
+{"name":"نظام البطاقات الجامعية","short_name":"بطاقات الجامعة","description":"إدارة وإصدار البطاقات الجامعية","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#f3f6f4","theme_color":"#123923","icons":[{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
